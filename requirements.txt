@@ -4,3 +4,4 @@ fastapi
 mysql
 pymysql
 sqlalchemy
+psycopg2-binary
